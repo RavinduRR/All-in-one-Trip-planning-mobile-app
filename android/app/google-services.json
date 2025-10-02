@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049207918284",
+    "project_id": "all-in-one-23282",
+    "storage_bucket": "all-in-one-23282.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049207918284:android:cee0386f7d54332bd0bc69",
+        "android_client_info": {
+          "package_name": "com.example.allinone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVzcWeHljhzKfpSg39oICeag4XRR27KGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
